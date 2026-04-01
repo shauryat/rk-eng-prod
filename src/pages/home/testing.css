@@ -1,0 +1,269 @@
+/* ===============================
+   TESTING PAGE MOBILE OPTIMIZATION
+================================ */
+
+/* Prevent horizontal overflow globally */
+.skin-1 {
+  overflow-x: hidden;
+  width: 100%;
+  max-width: 100vw;
+}
+
+/* Manufacturing Unit Section */
+.manufacturing-section {
+  margin-top: 0;
+  overflow-x: hidden;
+  width: 100%;
+  max-width: 100%;
+}
+
+.latest-project-info {
+  overflow-x: hidden;
+  width: 100%;
+  max-width: 100%;
+  box-sizing: border-box;
+  background-color: snow;
+  padding-left: 15%;
+  padding-right: 15%;
+}
+
+.manufacturing-content {
+  width: 100%;
+  max-width: 100%;
+  box-sizing: border-box;
+}
+
+.manufacturing-title {
+  color: #d6a44a;
+  font-weight: 400;
+  margin-bottom: 1.5rem;
+}
+
+.manufacturing-text {
+  font-family: 'Inter', sans-serif;
+  font-size: 18px;
+  line-height: 1.7;
+  color: #111111;
+  font-weight: 400;
+  word-wrap: break-word;
+  overflow-wrap: break-word;
+}
+
+.manufacturing-text-second {
+  margin-top: 1rem;
+}
+
+/* Mobile Optimizations */
+@media (max-width: 768px) {
+  /* Hero Section - General */
+  .hero-section.pt-50 {
+    padding-top: 20px !important;
+  }
+
+  .hero-section .hero-content br {
+    display: none;
+  }
+
+  /* Testing Page Specific Hero */
+  .testing-parallax .hero-section .title {
+    font-size: 1.8rem !important;
+    line-height: 1.3;
+    margin-bottom: 1rem;
+    text-align: center !important;
+  }
+
+  .testing-parallax .hero-section .description {
+    font-size: 0.95rem !important;
+    padding: 0 1rem;
+    line-height: 1.6;
+    margin-bottom: 0;
+    text-align: center !important;
+  }
+
+  .testing-parallax .hero-content {
+    text-align: center !important;
+  }
+
+  /* Parallax Height and Image Fix */
+  .testing-parallax {
+    height: 450px !important;
+    overflow: hidden;
+  }
+
+  .testing-parallax .react-parallax {
+    height: 450px !important;
+    width: 100% !important;
+  }
+
+  .testing-parallax .react-parallax-bg {
+    height: 180% !important;
+    width: 100% !important;
+    background-size: cover !important;
+    background-position: center center !important;
+    background-repeat: no-repeat !important;
+    object-fit: cover !important;
+    transform: scale(1.6) !important;
+    transform-origin: center center !important;
+  }
+
+  .testing-parallax {
+    overflow: hidden !important;
+  }
+
+  /* Hero Content Positioning on Mobile */
+  .testing-parallax .hero-section {
+    min-height: 450px;
+    display: flex;
+    align-items: flex-start;
+    padding-top: 5rem !important;
+    padding-bottom: 3rem !important;
+  }
+
+  .testing-parallax .hero-section .container {
+    height: 100%;
+    display: flex;
+    align-items: flex-start;
+  }
+
+  .testing-parallax .hero-section .row {
+    width: 100%;
+    margin: 0;
+    justify-content: center;
+  }
+
+  .testing-parallax .hero-content {
+    padding-top: 3rem;
+    padding-bottom: 2rem;
+    text-align: center !important;
+    width: 100%;
+  }
+
+  /* Manufacturing Unit Section */
+  .manufacturing-section {
+    padding-left: 0;
+    padding-right: 0;
+  }
+
+  .latest-project-info {
+    padding-left: 1rem !important;
+    padding-right: 1rem !important;
+    padding-top: 2rem !important;
+    padding-bottom: 2rem !important;
+    display: block !important;
+  }
+
+  .manufacturing-content {
+    width: 100%;
+    padding: 0;
+  }
+
+  .manufacturing-title {
+    font-size: 1.5rem !important;
+    margin-bottom: 1rem;
+    line-height: 1.3;
+  }
+
+  .manufacturing-text {
+    font-size: 15px !important;
+    line-height: 1.6 !important;
+    margin-bottom: 1rem;
+  }
+
+  .manufacturing-text-second {
+    margin-top: 1rem;
+    margin-bottom: 0;
+  }
+
+  /* Image Swiper Container */
+  .infra-swiper-container {
+    padding-left: 0 !important;
+    padding-right: 0 !important;
+    margin-left: 0 !important;
+    margin-right: 0 !important;
+    width: 100% !important;
+    max-width: 100% !important;
+  }
+
+  .infra-swiper-container .row {
+    margin-left: 0 !important;
+    margin-right: 0 !important;
+  }
+
+  .infra-swiper-container .row > div {
+    padding-left: 0 !important;
+    padding-right: 0 !important;
+  }
+
+  .infra-swiper-wrapper {
+    margin-left: 0 !important;
+    margin-right: 0 !important;
+    margin-top: 1.5rem !important;
+    margin-bottom: 1.5rem !important;
+    width: 100% !important;
+    overflow-x: hidden;
+  }
+
+  /* Testing Facilities Section */
+  #navProducts {
+    padding-left: 1rem;
+    padding-right: 1rem;
+  }
+
+  #navProducts .section-head h2.title {
+    font-size: 1.8rem !important;
+  }
+
+  #navProducts .section-head p {
+    font-size: 0.95rem !important;
+    line-height: 1.6;
+    padding: 0 0.5rem;
+  }
+}
+
+/* Tablet Optimizations */
+@media (min-width: 769px) and (max-width: 1024px) {
+  /* Parallax for Tablet */
+  .testing-parallax {
+    height: 500px !important;
+  }
+
+  .testing-parallax .react-parallax {
+    height: 500px !important;
+  }
+
+  .testing-parallax .react-parallax-bg {
+    height: 110% !important;
+    transform: scale(1.05) !important;
+  }
+
+  .testing-parallax .hero-section {
+    min-height: 500px;
+    padding-top: 4rem !important;
+  }
+
+  .latest-project-info {
+    padding-left: 5% !important;
+    padding-right: 5% !important;
+    padding-top: 3rem !important;
+    padding-bottom: 3rem !important;
+  }
+
+  .manufacturing-title {
+    font-size: 1.8rem !important;
+  }
+
+  .manufacturing-text {
+    font-size: 17px !important;
+  }
+
+  .infra-swiper-wrapper {
+    margin-left: -20px !important;
+  }
+}
+
+/* Desktop - Keep original negative margin */
+@media (min-width: 1025px) {
+  .infra-swiper-wrapper {
+    margin-left: -40px;
+  }
+}

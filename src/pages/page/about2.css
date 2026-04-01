@@ -1,0 +1,13 @@
+.infra-image {
+    margin-left: 0;
+    margin-right: 0;
+  }
+  
+  /* Desktop and up */
+  @media (min-width: 1024px) {
+    .infra-image {
+      margin-left: 8.125rem; /* 130px ÷ 16 = 8.125rem */
+      margin-right: 0;
+    }
+  }
+  

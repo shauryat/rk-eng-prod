@@ -1,0 +1,169 @@
+/* ---------- SPACING FIX ---------- */
+.spacer-section {
+  margin-top: -100px;
+}
+
+@media (max-width: 768px) {
+  .spacer-section {
+    margin-top: 0;
+  }
+}
+
+/* ---------- LEFT SECTION ---------- */
+.about-left,
+.about-right {
+  background-color: #f3f3f3;
+  display: flex;
+  align-items: center;
+}
+
+.about-inner {
+  max-width: 700px;
+  margin: auto;
+  padding: 40px 20px;
+  width: 100%;
+}
+
+.about-title {
+  color: #b68934;
+  font-weight: 400;
+  margin-bottom: 20px;
+}
+
+.about-image {
+  width: 100%;
+  border-radius: 3px;
+}
+
+.arrow-wrap {
+  margin-top: 25px;
+  margin-bottom: -40px;
+}
+
+.arrow-icon {
+  font-size: 2.5rem;
+  color: #b68934;
+}
+
+/* ---------- CARDS ---------- */
+.cards-wrapper {
+  max-width: 700px;
+  margin: auto;
+  padding: 60px 20px;
+}
+
+.info-card {
+  background: #fff;
+  border: 1px solid #eee;
+  border-left: 5px solid #d6a44a;
+  padding: 18px;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+  transition: all 0.3s ease;
+  margin-bottom: 22px;
+  cursor: pointer;
+}
+
+.info-card.active {
+  background: #b68934;
+  border-color: #b68934;
+}
+
+.card-icon {
+  color: #b68934;
+  font-size: 1.4rem;
+}
+
+.info-card.active .card-icon,
+.info-card.active .card-text {
+  color: #fff;
+}
+
+.card-text {
+  font-size: 17px;
+  margin: 0;
+  color: #b68934;
+}
+
+.about-img {
+  width: 100%;
+  max-width: 640px;
+  display: block;
+  margin: 20px 50px 0;
+  object-fit: cover;
+  border-radius: 4px;
+}
+
+/* Override global CSS that hides the image on mobile */
+@media (max-width: 991px) {
+  .our-story-thum {
+    display: block !important;
+  }
+}
+
+/* ---------- MOBILE OPTIMIZATION ---------- */
+@media (max-width: 768px) {
+  .about-inner,
+  .cards-wrapper {
+    padding: 30px 15px;
+  }
+
+  .about-title {
+    font-size: 1.6rem;
+  }
+
+  .arrow-icon {
+    font-size: 2rem;
+  }
+
+  .info-card {
+    padding: 16px;
+    gap: 12px;
+  }
+
+  /* Hover fallback for touch */
+  .info-card:active {
+    background: #b68934;
+  }
+
+  .info-card:active .card-icon,
+  .info-card:active .card-text {
+    color: #fff;
+  }
+
+  /* Image optimization for mobile */
+  .about-img {
+    max-width: 100%;
+    margin: 24px 0 0 0;
+    padding: 0 15px;
+    width: calc(100% - 30px);
+    height: auto;
+    object-fit: cover;
+    border-radius: 4px;
+  }
+
+  .our-story-thum {
+    display: block !important;
+    padding: 0;
+    margin-bottom: 30px;
+  }
+
+  /* Add margin-bottom to Learn More button in Testing Facilities section on mobile */
+  .overlay-black-middle .container > a[href="/testing"] {
+    margin-bottom: 1em !important;
+    display: block;
+  }
+}
+
+/* Mobile-only margin bottom div (default hidden) */
+.mobile-margin-bottom {
+  display: none !important;
+}
+
+@media (max-width: 768px) {
+  .mobile-margin-bottom {
+    display: block !important;
+  }
+}

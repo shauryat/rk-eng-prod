@@ -1,0 +1,120 @@
+/* ========================================
+   Shared Parallax Hero Mobile Optimizations
+   Applies to sections that use class "hero-parallax"
+======================================== */
+
+/* Ensure background images cover and stay centered */
+.hero-parallax .react-parallax-bg {
+  background-size: cover !important;
+  background-position: center center !important;
+  background-repeat: no-repeat !important;
+  object-fit: cover !important;
+}
+
+@media (max-width: 768px) {
+  /* Hero Section - General */
+  .hero-parallax .hero-section.pt-50 {
+    padding-top: 80px !important;
+  }
+
+  .hero-parallax .hero-section .hero-content br {
+    display: none;
+  }
+
+  /* Hero height and overflow control */
+  .hero-parallax {
+    height: 450px !important;
+    overflow: hidden;
+  }
+
+  .hero-parallax .react-parallax {
+    height: 450px !important;
+    width: 100% !important;
+  }
+
+  .hero-parallax .react-parallax-bg {
+    height: 320% !important;
+    width: 100% !important;
+    background-size: cover !important;
+    background-position: center center !important;
+    background-repeat: no-repeat !important;
+    object-fit: cover !important;
+    transform: scale(2.8) !important;
+    transform-origin: center center !important;
+  }
+
+  .hero-parallax {
+    overflow: hidden !important;
+  }
+
+  /* Content positioning */
+  .hero-parallax .hero-section {
+    min-height: 450px;
+    display: flex;
+    align-items: flex-start;
+    padding-top: 5rem !important;
+    padding-bottom: 3rem !important;
+  }
+
+  .hero-parallax .hero-section .container {
+    height: 100%;
+    display: flex;
+    align-items: flex-start;
+  }
+
+  .hero-parallax .hero-section .row {
+    width: 100%;
+    margin: 0;
+    justify-content: center;
+  }
+
+  .hero-parallax .hero-content {
+    padding-top: 3rem;
+    padding-bottom: 2rem;
+    text-align: center !important;
+    width: 100%;
+  }
+
+  /* Typography */
+  .hero-parallax .hero-section .title {
+    font-size: 1.8rem !important;
+    line-height: 1.3;
+    margin-bottom: 1rem;
+    text-align: center !important;
+  }
+
+  .hero-parallax .hero-section .description {
+    font-size: 0.95rem !important;
+    padding: 0 1rem;
+    line-height: 1.6;
+    margin-bottom: 0;
+    text-align: center !important;
+  }
+
+  /* Reduce manual line breaks on mobile */
+  .hero-parallax .hero-content br {
+    display: none;
+  }
+}
+
+@media (min-width: 769px) and (max-width: 1024px) {
+  /* Tablet adjustments */
+  .hero-parallax {
+    height: 500px !important;
+  }
+
+  .hero-parallax .react-parallax {
+    height: 500px !important;
+  }
+
+  .hero-parallax .react-parallax-bg {
+    height: 110% !important;
+    transform: scale(1.05) !important;
+  }
+
+  .hero-parallax .hero-section {
+    min-height: 500px;
+    padding-top: 4rem !important;
+    padding-bottom: 3rem !important;
+  }
+}
